@@ -1,7 +1,31 @@
+# Local databases & WAL/SHM files
+*.sqlite
+*.sqlite*
+*.sqlite3
+*.db
+*.db-*
 restaurant.sqlite*
+
+# Backups & local runtime data
 backups/
-*.log
-.env
-node_modules/
-.DS_Store
+*.bak
 demo-data/
+data/
+
+# Environment & private configuration
+.env
+.env.*
+!.env.example
+
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db

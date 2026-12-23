@@ -79,12 +79,14 @@ transaction(() => {
   for (const name of []) sql('INSERT OR IGNORE INTO stations(name) VALUES(?)').run(name)
   if (sql('SELECT count(*) AS n FROM menu').get().n) return
   let category, station
-  for (const row of readFileSync(join(root, 'menu.txt'), 'utf8').trim().split('\n')) {
+  for (const rawRow of readFileSync(join(root, 'menu.txt'), 'utf8').trim().split(/\r?\n/)) {
+    const row = rawRow.trim()
+    if (!row) continue
     if (row.startsWith('#')) {
-      [category, station] = row.slice(1).split('|')
+      [category, station] = row.slice(1).split('|').map(s => s.trim())
       continue
     }
-    const [name, price, override] = row.split('|')
+    const [name, price, override] = row.split('|').map(s => s.trim())
     sql('INSERT INTO menu(name,category,station,cents,active) VALUES(?,?,?,?,?)')
       .run(name, category, override || station, price ? Number(price) * 100 : null, price ? 1 : 0)
   }
