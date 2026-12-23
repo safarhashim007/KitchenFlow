@@ -1,0 +1,15 @@
+#Soups|Main
+Dal Soup|12
+Tomato Soup|10
+#Rice|Main
+Vegetable Rice|18
+#Tandoor|Tandoor
+Chicken Tikka|25
+Paneer Tikka|22
+Garlic Naan|6
+#Chinese|Chinese
+Veg Hakka Noodles|19
+Chicken Manchurian|24
+#Beverages|Main
+Mango Lassi|9
+Lemon Juice|7

@@ -1,0 +1,3 @@
+# Field engineering case study
+
+A restaurant trial exercised Windows installation, automatic startup in a separate release, and three Ethernet kitchen printers. One DHCP printer had an outdated configured address. A second printer initially failed network reachability, later recovered for an unknown reason. Windows-driver sample orders and preparation notes printed. Direct network tickets also appeared; timing was uncertain. Two printers clipped the final line, and a later feed trial produced complete short test slips. No production deployment or real customer usage is claimed. The public baseline omits client identity, network addresses, receipts and credentials. Full routing, long tickets, cancellation printing and reliability remain unverified.

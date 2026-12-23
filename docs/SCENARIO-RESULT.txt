@@ -1,0 +1,11 @@
+
+> kitchenflow@1.0.0 scenario
+> node scripts/scenario.mjs
+
+{
+  "orders": 481,
+  "tickets": 1445,
+  "requests": 503,
+  "p95Ms": 25,
+  "checks": "routing, duplicate concurrency, additions, voids, ready, backup integrity, restart persistence"
+}

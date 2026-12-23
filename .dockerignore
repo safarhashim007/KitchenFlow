@@ -1,0 +1,6 @@
+.git
+node_modules
+*.sqlite*
+backups
+demo-data
+.env

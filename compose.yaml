@@ -1,0 +1,16 @@
+services:
+  kitchenflow:
+    build: .
+    ports:
+      - '127.0.0.1:8080:8080'
+    environment:
+      KOT_DEMO_SETUP: '1'
+    volumes:
+      - kitchenflow-data:/data
+    healthcheck:
+      test: ['CMD','node','-e','fetch("http://127.0.0.1:8080/health").then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))']
+      interval: 15s
+      timeout: 5s
+      retries: 3
+volumes:
+  kitchenflow-data:

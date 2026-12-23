@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>KitchenFlow · Restaurant POS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235a4636'/%3E%3Cpath d='M18 14h28v36l-7-4-7 4-7-4-7 4z' fill='%23f8f1dc'/%3E%3Cpath d='M24 24h16m-16 8h16m-16 8h10' stroke='%23668b4a' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header>
+    <div class="brand"><img class="mark" width="48" height="48" alt="" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235a4636'/%3E%3Cpath d='M18 14h28v36l-7-4-7 4-7-4-7 4z' fill='%23f8f1dc'/%3E%3Cpath d='M24 24h16m-16 8h16m-16 8h10' stroke='%23668b4a' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E"><div>KitchenFlow<small>Restaurant</small></div></div>
+    <nav id="nav" aria-label="Workspace"></nav>
+    <div class="system"><span id="connection" role="status">Connecting</span><time id="clock"></time></div>
+  </header>
+  <main id="screen"><p>Loading dining room…</p></main>
+  <div id="notice" role="status"></div>
+  <dialog id="preview"><div id="paper"></div><div class="actions"><button id="print" class="primary">Print</button><button id="dismiss">Close</button></div></dialog>
+  <script type="module" src="/app.js"></script>
+</body></html>
